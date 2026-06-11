@@ -1,0 +1,9 @@
+id,name,email,region,total_spent,active
+1,Sarah Jenkins,sarah.j@example.com,North America,120.50,true
+2,Kenji Sato,kenji@example.com,Asia,45.00,true
+3,Elena Rostova,elena.r@example.com,Europe,310.00,true
+4,David Vance,david.v@example.com,North America,15.75,false
+5,Amara Diallo,amara@example.com,Africa,89.90,true
+6,Carlos Diaz,carlos.d@example.com,South America,215.00,true
+7,Sarah Smith,sarah.smith@example.com,North America,65.00,true
+8,Chloe Dupont,chloe@example.com,Europe,420.50,false

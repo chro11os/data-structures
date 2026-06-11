@@ -1,0 +1,24 @@
+{
+  "invoice_number": "INV-2026-0042",
+  "client_name": "FitLife Gym Inc.",
+  "client_email": "billing@fitlifegym.com",
+  "date": "2026-06-05",
+  "items": [
+    {
+      "description": "Website Maintenance (Monthly)",
+      "quantity": 1,
+      "unit_price": 150.00
+    },
+    {
+      "description": "SEO Consultation (Hours)",
+      "quantity": 4,
+      "unit_price": 75.00
+    },
+    {
+      "description": "Custom Contact Form Plugin",
+      "quantity": 1,
+      "unit_price": 45.00
+    }
+  ],
+  "tax_rate": 0.08
+}
